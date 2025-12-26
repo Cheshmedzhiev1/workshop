@@ -13,6 +13,14 @@ public class GiftMapper {
         gift.setName(request.getName());
         gift.setCategory(request.getCategory());
         gift.setTargetAge(request.getTargetAge());
+
+        if (request.getStatus() != null) {
+            gift.setStatus(request.getStatus());
+        }
+        if (request.getIsWrapped() != null) {
+            gift.setIsWrapped(request.getIsWrapped());
+        }
+
         return gift;
     }
 

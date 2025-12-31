@@ -20,18 +20,43 @@ public class GiftRequest {
     private GiftStatus status;
     private Boolean isWrapped;
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
+    public String getName() {
+        return name;
+    }
 
-    public GiftCategory getCategory() { return category; }
-    public void setCategory(GiftCategory category) { this.category = category; }
+    public void setName(String name) {
+        this.name = name;
+    }
 
-    public Integer getTargetAge() { return targetAge; }
-    public void setTargetAge(Integer targetAge) { this.targetAge = targetAge; }
+    public GiftCategory getCategory() {
+        return category;
+    }
 
-    public GiftStatus getStatus() { return status; }
-    public void setStatus(GiftStatus status) { this.status = status; }
+    public void setCategory(GiftCategory category) {
+        this.category = category;
+    }
 
-    public Boolean getIsWrapped() { return isWrapped; }
-    public void setIsWrapped(Boolean isWrapped) { this.isWrapped = isWrapped; }
+    public Integer getTargetAge() {
+        return targetAge;
+    }
+
+    public void setTargetAge(Integer targetAge) {
+        this.targetAge = targetAge;
+    }
+
+    public GiftStatus getStatus() {
+        return status;
+    }
+
+    public void setStatus(GiftStatus status) {
+        this.status = status;
+    }
+
+    public Boolean getIsWrapped() {
+        return isWrapped;
+    }
+
+    public void setIsWrapped(Boolean isWrapped) {
+        this.isWrapped = isWrapped;
+    }
 }

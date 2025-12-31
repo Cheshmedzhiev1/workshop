@@ -12,8 +12,19 @@ public class ElfRequest {
     @NotNull(message = "Skill level is required")
     private SkillLevel skillLevel;
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
-    public SkillLevel getSkillLevel() { return skillLevel; }
-    public void setSkillLevel(SkillLevel skillLevel) { this.skillLevel = skillLevel; }
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public SkillLevel getSkillLevel() {
+        return skillLevel;
+    }
+
+    public void setSkillLevel(SkillLevel skillLevel) {
+        this.skillLevel = skillLevel;
+    }
 }
